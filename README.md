@@ -17,10 +17,6 @@ Markdown/HTML/CSS directly and push to `master`; GitHub Actions builds and deplo
   don't add new ones there either, just update `files/cv.md` and the "current" PDF.
 - `_layouts/`, `_includes/`, `assets/css/main.css` — site chrome and styling. One hand-written
   stylesheet, no Sass/build step.
-- `2025HerouxFamilyAlbum.html` — shared privately by direct link only; not in the nav, not in
-  `sitemap.xml` (excluded via the `defaults` entry in `_config.yml`, keyed to this exact path —
-  deliberately kept as a plain static file with no front matter, so it's never run through
-  Liquid), and marked `noindex`.
 
 ## Related sites on this domain
 
