@@ -27,6 +27,8 @@ nav:
     url: /Projects/
   - title: Publications
     url: /#publications
+  - title: Papers & Videos
+    url: /papers/
   - title: Collegeville
     url: https://collegeville.github.io
     external: true
